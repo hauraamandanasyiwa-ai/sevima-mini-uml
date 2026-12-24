@@ -1,3 +1,23 @@
+## Indeks Lengkap Proyek SIMAK Mini (Minggu 1 – Minggu 11)
+
+- **Dokumentasi Teknis Lengkap (Minggu 1–11):** [docs/DOKUMENTASI-LENGKAP-MINGGU-1-11.md](docs/DOKUMENTASI-LENGKAP-MINGGU-1-11.md)
+- **Laporan Proyek Lengkap (Minggu 1–11):** [docs/LAPORAN-PROYEK-MINGGU-1-11.md](docs/LAPORAN-PROYEK-MINGGU-1-11.md)
+
+| Minggu | Branch | Fokus Modul | Laporan Khusus Minggu |
+| :---: | :--- | :--- | :--- |
+| 1 | [minggu-1](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-1) | Analisis Domain & UML Awal | [Laporan Minggu 1](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-1/docs/LAPORAN-MINGGU-1.md) |
+| 2 | [minggu-2](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-2) | Penyempurnaan UML, SOLID, & ADR | [Laporan Minggu 2](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-2/docs/LAPORAN-MINGGU-2.md) |
+| 3 | [minggu-3](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-3) | Modul PMB (Skema, Alembic, Registrasi) | [Laporan Minggu 3](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-3/docs/LAPORAN-MINGGU-3.md) |
+| 4 | [minggu-4](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-4) | Approval PMB, NIM Generator, & Testing | [Laporan Minggu 4](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-4/docs/LAPORAN-MINGGU-4.md) |
+| 5 | [minggu-5](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-5) | Modul KRS (Skema 4 Tabel, Chain of Responsibility, Query Prasyarat) | [Laporan Minggu 5](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-5/docs/LAPORAN-MINGGU-5.md) |
+| 6 | [minggu-6](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-6) | State Machine KRS, Transaksi ACID, Hypothesis PBT, & CSP Recommender | [Laporan Minggu 6](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-6/docs/LAPORAN-MINGGU-6.md) |
+| 7 | [minggu-7](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-7) | Modul Jadwal & Ruang (Detektor 3D Naive + Sweep, SchedulingService) | [Laporan Minggu 7](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-7/docs/LAPORAN-MINGGU-7.md) |
+| 8 | [minggu-8](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-8) | Observer + Outbox, Integrasi KRS, AI Rescheduler, Conflict UI, iCalendar | [Laporan Minggu 8](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-8/docs/LAPORAN-MINGGU-8.md) |
+| 9 | [minggu-9](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-9) | Modul Nilai, Audit Trail, Kalkulator IPS/IPK, Transkrip PDF/HTML/CSV | [Laporan Minggu 9](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-9/docs/LAPORAN-MINGGU-9.md) |
+| 10 | [minggu-10](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-10) | Finalisasi & Acceptance Testing End-to-End Lintas Modul | [Laporan Minggu 10](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-10/docs/LAPORAN-MINGGU-10.md) |
+| 11 | [minggu-11](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/tree/minggu-11) | Modul Keuangan SPP, APScheduler, HMAC Webhook, Dashboard & AI Finance | [Laporan Minggu 11](https://github.com/hauraamandanasyiwa-ai/sevima-mini-uml/blob/minggu-11/docs/LAPORAN-MINGGU-11.md) |
+
+---
 # SEVIMA-Mini — Desain Sistem Akademis dengan UML (Materi 1 · Minggu 1 & 2)
 
 Repositori ini berisi paket desain arsitektur lengkap sistem informasi akademik **SEVIMA-Mini** untuk mata kuliah **Pemrograman Berorientasi Objek (OOP)** dengan pendekatan **AI-First Development**.
