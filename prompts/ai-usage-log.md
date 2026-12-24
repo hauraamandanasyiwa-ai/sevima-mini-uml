@@ -13,7 +13,7 @@ Dokumen ini disusun sesuai **AI-First Development Charter** mata kuliah Pemrogra
 | **AI Tools Digunakan** | Gemini LLM, IDE Assistant (VSCode) |
 | **Diagram Tool** | Mermaid (`diagrams/class-diagram.mmd`) |
 | **Kepatuhan Privasi** | Tidak ada data pribadi/rahasia (NIM asli, NIK, nilai asli mahasiswa) yang dimasukkan ke dalam prompt. |
-| **Verifikasi Pemahaman** | Seluruh relasi, kardinalitas, *visibility modifier*, dan pemecahan SOLID telah diaudit dan dipahami secara manual untuk kesiapan *viva*. |
+| **Verifikasi Pemahaman** | Seluruh relasi, kardinalitas, *visibility modifier*, dan pemecahan SOLID telah diaudit dan dipahami secara manual. |
 
 ---
 
@@ -207,7 +207,7 @@ Berikut adalah kesalahan nyata yang ditemukan pada output AI awal dan perbaikan 
 
 ### 4. Reflect (Merefleksikan)
 - **Pelajaran Utama:** AI sangat mempercepat pembuatan *draft* awal UML dan membantu mengaudit pelanggaran SOLID, tetapi AI tetap membutuhkan kendali penuh dari arsitek manusia. Tanpa pemahaman domain dan validasi kritis, kesalahan halus seperti *visibility* `-password`, penempatan `Grade`, dan *circular dependency* akan terbawa hingga fase implementasi kode di Minggu 3–16.
-- **Kesiapan Minggu 2 & Viva:** Struktur class saat ini sudah modular, setiap class memiliki tanggung jawab tunggal (< 8 method per class), dan seluruh keputusan desain dapat dijelaskan secara lisan tanpa bantuan AI. Pada Minggu 2, diagram ini siap disinkronkan dengan *Use Case Diagram* dan *Sequence Diagram* (PMB & Validasi KRS).
+- **Kesiapan Minggu 2:** Struktur class saat ini sudah modular, setiap class memiliki tanggung jawab tunggal (< 8 method per class), dan seluruh keputusan desain dapat dijelaskan secara lisan tanpa bantuan AI. Pada Minggu 2, diagram ini siap disinkronkan dengan *Use Case Diagram* dan *Sequence Diagram* (PMB & Validasi KRS).
 
 
 ---
@@ -411,4 +411,4 @@ Setiap ADR wajib memiliki 5 bagian: Konteks, Keputusan, Alternatif & Trade-off, 
 
 ### 4. Reflect (Merefleksikan)
 - **Pelajaran Utama:** Menguji *Class Diagram* menggunakan *Sequence Diagram* adalah cara paling efektif untuk mendeteksi desain yang kurang sinkron atau terlalu gemuk (*God Object*). Meminta AI mengkritik hasilnya sendiri menghasilkan temuan berharga, tetapi keputusan akhir (seperti memilih *Observer + DIP* dan membalik arah `<<extend>>`) tetap menjadi tanggung jawab arsitek manusia.
-- **Kesiapan Implementasi Minggu 3 & Viva:** Modul `PMBService`, `PMBRepository`, dan `UserFactory` kini sudah memiliki kontrak method dan alur error handling yang sangat jelas sehingga siap langsung diimplementasikan ke kode dan *unit test* pada Minggu 3. Seluruh panah, relasi, dan pattern telah dipahami secara mendalam untuk sesi *viva*.
+- **Kesiapan Implementasi Minggu 3:** Modul `PMBService`, `PMBRepository`, dan `UserFactory` kini sudah memiliki kontrak method dan alur error handling yang sangat jelas sehingga siap langsung diimplementasikan ke kode dan *unit test* pada Minggu 3. Seluruh panah, relasi, dan pattern telah dipahami secara mendalam.
